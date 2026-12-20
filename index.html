@@ -164,6 +164,7 @@ footer{padding-block:32px;color:var(--muted);font-size:.85rem}
 <body>
 <nav class="top" aria-label="Sections"><div class="wrap">
   <a class="brand" href="#top">Feng Liu</a>
+  <a class="l" href="#hbf-sim">HBF simulation</a>
   <a class="l" href="#research">HBF book</a>
   <a class="l" href="#book">ML book</a>
   <a class="l" href="#expertise">Expertise</a>
@@ -194,6 +195,34 @@ footer{padding-block:32px;color:var(--muted);font-size:.85rem}
 </div></header>
 
 <main>
+<section id="hbf-sim"><div class="wrap">
+  <div class="sec-head"><div><div class="eyebrow">Ongoing project · 2026</div><h2>HBF Open Simulation Framework in LLM System Architecture</h2><p>Four open-source simulators and a set of analytical models, joined into one system simulation of High Bandwidth Flash in LLM systems, from flash planes to GPU clusters.</p></div></div>
+  <div class="feature">
+    <div class="panel">
+      <span class="chip live">Ongoing · updated with new results</span>
+      <h3>How fast, how many GPUs, at what cost, and how reliable</h3>
+      <p>The framework links a cluster training simulator, an LLM serving simulator, a device-level HBF simulator and a flash timing model through analytical models. It answers the questions an AI system-memory architect faces before HBF hardware exists, and checks itself against published work.</p>
+      <ul class="scope">
+        <li>LLM system architecture: HBM, HBF and host DRAM under training, fine-tuning and serving workloads</li>
+        <li>HBF: what limits its speed, and the cooling it needs</li>
+        <li>Reliability of the HBF stack and of the whole LLM system</li>
+        <li>Nine LLM models, dense and mixture-of-experts, from 8B to 1T parameters</li>
+      </ul>
+      <a class="btn" href="https://frank5569.github.io/hbf-simulation/" target="_blank" rel="noopener">Open the simulation site <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="panel">
+      <div class="eyebrow">Highlights</div>
+      <div class="stats" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-top:12px">
+        <div class="stat"><b>12</b><span>published results reproduced or compared</span></div>
+        <div class="stat"><b>3.7%</b><span>mean error against published training times</span></div>
+        <div class="stat" style="padding-left:0;border-left:0;border-top:1px solid var(--line)"><b>4 + 4</b><span>HBM + HBF stacks matched 8 HBM stacks in a simulated heavy serving load, with good cooling</span></div>
+        <div class="stat" style="border-top:1px solid var(--line)"><b>5 → 1</b><span>GPUs needed to fine-tune a 1T model with LoRA</span></div>
+      </div>
+      <p>The white paper is available from the author on request. Next: runs on an NVIDIA GPU workstation.</p>
+    </div>
+  </div>
+</div></section>
+
 <section id="research"><div class="wrap">
   <div class="sec-head"><div><div class="eyebrow">New book · 2026</div><h2>High Bandwidth Flash (HBF): Technology and Market Assessment</h2></div></div>
   <div class="book">
