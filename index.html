@@ -218,10 +218,12 @@ footer{padding-block:32px;color:var(--muted);font-size:.85rem}
         <div class="stat"><b>3.7%</b><span>mean error against published training times</span></div>
         <div class="stat" style="padding-left:0;border-left:0;border-top:1px solid var(--line)"><b>4 + 4</b><span>HBM + HBF stacks matched 8 HBM stacks in a simulated heavy serving load, with good cooling</span></div>
         <div class="stat" style="border-top:1px solid var(--line)"><b>5 → 1</b><span>GPUs needed to fine-tune a 1T model with LoRA</span></div>
-        <div class="stat" style="grid-column:1/-1;padding-left:0;border-left:0;border-top:1px solid var(--line)"><b>1.6×</b><span>GPU-seconds for full fine-tuning of a 1T model on HBM alone, 71 GPUs across nine servers, against HBM + HBF on 19 GPUs, once network time is counted</span></div>
+        <div class="stat" style="padding-left:0;border-left:0;border-top:1px solid var(--line)"><b>1.6×</b><span>GPU-seconds for full fine-tuning of a 1T model on HBM alone, 71 GPUs across nine servers, against HBM + HBF on 19 GPUs, once network time is counted</span></div>
+        <div class="stat" style="border-top:1px solid var(--line)"><b>17 W</b><span>heat per HBF stack from writing 14 GB/s, nearly all of an 18 W cooling budget: write bandwidth and cooling set the cost of full fine-tuning</span></div>
+        <div class="stat" style="grid-column:1/-1;padding-left:0;border-left:0;border-top:1px solid var(--line)"><b>1 hour</b><span>RL policy updates about hourly keep HBF wear near 2,600 erase cycles in five years; updates every minute would need 158,000</span></div>
       </div>
       <p><b>Next: from simulation to the data center.</b> As HBF parts become available, calibrate the framework against real hardware and scale it to data-center systems. Cover mainstream models and the workloads that matter most: inference serving, reasoning models with long contexts and long outputs, and the read-mostly parts of training, such as frozen weights for fine-tuning, reinforcement-learning rollouts and checkpoints. The aim is to help develop, specify and validate HBF alongside HBM in LLM system architecture.</p>
-      <p>The white paper is available from the author on request.</p>
+      <p>The white paper, with a step-by-step operation guide, and a companion document on the analytical models are available from the author on request.</p>
     </div>
   </div>
 </div></section>
